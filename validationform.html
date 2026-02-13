@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validation Form</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background:#f3f6ff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+}
+.box{
+  background:white;
+  padding:25px;
+  width:320px;
+  border-radius:10px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.12);
+}
+label{ display:block; margin-top:12px; font-weight:600; }
+input{
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+button{
+  width:100%;
+  margin-top:16px;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  background:#4c6fff;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+.err{
+  color:red;
+  font-size:12px;
+  height:14px;
+}
+#success{
+  color:green;
+  text-align:center;
+  margin-top:10px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+<h2>Registration Form</h2>
+
+<form id="myForm" novalidate>
+
+<label>Full Name</label>
+<input type="text" id="name">
+<small class="err" id="nameErr"></small>
+
+<label>Email</label>
+<input type="text" id="email">
+<small class="err" id="emailErr"></small>
+
+<label>Phone</label>
+<input type="text" id="phone">
+<small class="err" id="phoneErr"></small>
+
+<label>Password</label>
+<input type="password" id="pass">
+<small class="err" id="passErr"></small>
+
+<label>Confirm Password</label>
+<input type="password" id="cpass">
+<small class="err" id="cpassErr"></small>
+
+<button type="submit">Submit</button>
+<p id="success"></p>
+
+</form>
+</div>
+
+<script>
+const form = document.getElementById("myForm");
+
+form.addEventListener("submit", function(e){
+e.preventDefault();
+
+let ok = true;
+
+let name = document.getElementById("name").value.trim();
+let email = document.getElementById("email").value.trim();
+let phone = document.getElementById("phone").value.trim();
+let pass = document.getElementById("pass").value;
+let cpass = document.getElementById("cpass").value;
+
+document.getElementById("nameErr").innerText="";
+document.getElementById("emailErr").innerText="";
+document.getElementById("phoneErr").innerText="";
+document.getElementById("passErr").innerText="";
+document.getElementById("cpassErr").innerText="";
+document.getElementById("success").innerText="";
+
+if(name.length<3){
+document.getElementById("nameErr").innerText="Minimum 3 characters";
+ok=false;
+}
+
+if(!email.includes("@")){
+document.getElementById("emailErr").innerText="Invalid email";
+ok=false;
+}
+
+if(phone.length!=10){
+document.getElementById("phoneErr").innerText="Phone must be 10 digits";
+ok=false;
+}
+
+if(pass.length<6){
+document.getElementById("passErr").innerText="Minimum 6 characters";
+ok=false;
+}
+
+if(pass!==cpass){
+document.getElementById("cpassErr").innerText="Passwords do not match";
+ok=false;
+}
+
+if(ok){
+document.getElementById("success").innerText="Form submitted successfully ✅";
+form.reset();
+}
+
+});
+</script>
+
+</body>
+</html>
