@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anshuman Patil | Portfolio</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    /* Tag selector */
+    section { scroll-margin-top: 90px; }
+
+    /* Class selector */
+    .skill-badge { margin: 6px 6px 0 0; }
+
+    /* ID selector */
+    #heroTitle { letter-spacing: 1px; }
+
+    .card-hover:hover { transform: translateY(-3px); transition: 0.2s; }
+
+    /* Dropdown tweak */
+    .dropdown-menu a:hover { background: #f2f2f2; }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR (Bootstrap + dropdown + links within page + new tab) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Anshuman</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              More
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#contact">Contact</a></li>
+              <li><a class="dropdown-item" href="about.html">Open About Page</a></li>
+              <li><a class="dropdown-item" href="https://github.com/" target="_blank">GitHub (New Tab)</a></li>
+            </ul>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO (background image + position property in external CSS) -->
+  <header id="home" class="hero d-flex align-items-center">
+    <div class="container text-white">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 id="heroTitle" class="display-5 fw-bold">Hi, I’m Anshuman Patil</h1>
+          <p class="lead">
+            TY B.Tech CSE | Full Stack Learner | Building Projects with Java, DBMS, Web Dev
+          </p>
+
+          <!-- Inline CSS (requirement) -->
+          <a href="#projects" class="btn btn-warning btn-lg me-2" style="border:2px solid #000;">
+            View Projects
+          </a>
+
+          <a href="#contact" class="btn btn-outline-light btn-lg">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="col-lg-5 text-center mt-4 mt-lg-0">
+          <!-- Image -->
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80"
+               class="img-fluid rounded-4 shadow"
+               alt="Profile">
+          <p class="mt-2 small">Tip: You can replace this with your own photo.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT (paragraphs + list + formatting) -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-3">About Me</h2>
+      <p>
+        I am a Computer Science student at <strong>MITWPU</strong> passionate about
+        <span class="text-primary fw-semibold">Full Stack Development</span>, problem solving, and building real-world systems.
+      </p>
+      <p class="mb-4">
+        My interests include <em>DBMS, DSA, Web Development, and Java-based applications</em>.
+        I enjoy creating projects that are clean, useful, and user-friendly.
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="p-4 border rounded-4 bg-light">
+            <h5 class="fw-bold">Highlights</h5>
+            <ul class="mb-0">
+              <li>Strong foundation in DSA + DBMS</li>
+              <li>Hands-on with Bootstrap responsive design</li>
+              <li>Comfortable with Git & GitHub workflow</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="p-4 border rounded-4 bg-light">
+            <h5 class="fw-bold">Quick Links</h5>
+            <p class="mb-2">
+              <a href="#skills">Go to Skills</a> |
+              <a href="#projects">Go to Projects</a>
+            </p>
+            <p class="mb-0">
+              Open my LinkedIn in new tab:
+              <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS (badges + class selector) -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Skills</h2>
+
+      <div class="mb-3">
+        <span class="badge text-bg-dark skill-badge">HTML5</span>
+        <span class="badge text-bg-dark skill-badge">CSS3</span>
+        <span class="badge text-bg-dark skill-badge">Bootstrap</span>
+        <span class="badge text-bg-dark skill-badge">Java</span>
+        <span class="badge text-bg-dark skill-badge">MySQL</span>
+        <span class="badge text-bg-dark skill-badge">Git/GitHub</span>
+      </div>
+
+      <!-- Table requirement -->
+      <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
+          <thead class="table-dark">
+            <tr>
+              <th>Skill</th>
+              <th>Level</th>
+              <th>Evidence</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bootstrap</td>
+              <td>Intermediate</td>
+              <td>Responsive pages, Navbar, Grid</td>
+            </tr>
+            <tr>
+              <td>DBMS</td>
+              <td>Intermediate</td>
+              <td>SQL Joins, Triggers, Procedures</td>
+            </tr>
+            <tr>
+              <td>Java</td>
+              <td>Intermediate</td>
+              <td>OOP, File I/O, Exception Handling</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS (cards + images + links) -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold mb-4">Projects</h2>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm rounded-4 card-hover">
+            <img src="anshphoto.png"
+                 class="card-img-top" alt="Project">
+            <div class="card-body">
+              <h5 class="card-title">E-Governance SLA Monitor</h5>
+              <p class="card-text">Java-based monitoring system with OOP + multithreading + persistence.</p>
+              <a href="#contact" class="btn btn-sm btn-primary">Discuss</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm rounded-4 card-hover">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+                 class="card-img-top" alt="Project">
+            <div class="card-body">
+              <h5 class="card-title">Portfolio Website</h5>
+              <p class="card-text">Bootstrap responsive website with sections, forms, and styling.</p>
+              <a href="about.html" class="btn btn-sm btn-outline-dark">Open About Page</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm rounded-4 card-hover">
+            <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=800&q=80"
+                 class="card-img-top" alt="Project">
+            <div class="card-body">
+              <h5 class="card-title">DBMS Mini System</h5>
+              <p class="card-text">SQL schema + triggers + procedures for a simple app database.</p>
+              <a href="https://www.mysql.com/" target="_blank" class="btn btn-sm btn-success">Reference (New Tab)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- List requirement -->
+      <div class="mt-5">
+        <h5 class="fw-bold">What I’m Learning Next</h5>
+        <ol>
+          <li>JavaScript DOM + validation</li>
+          <li>React basics</li>
+          <li>Backend with Node / Java Servlets</li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT (form elements + dropdown list + tag selector) -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-3">Contact Me</h2>
+      <p>Fill this form and I’ll get back to you.</p>
+
+      <div class="row">
+        <div class="col-lg-8">
+          <form class="p-4 border rounded-4 bg-white shadow-sm">
+
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <!-- Dropdown list requirement -->
+            <div class="mb-3">
+              <label class="form-label">Reason</label>
+              <select class="form-select" required>
+                <option value="">Select</option>
+                <option>Project Collaboration</option>
+                <option>Internship Opportunity</option>
+                <option>General Query</option>
+              </select>
+            </div>
+
+            <!-- "tag selector" (HTML tag) shown with textarea + button -->
+            <div class="mb-3">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Write your message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark px-4">Submit</button>
+
+          </form>
+        </div>
+
+        <div class="col-lg-4 mt-4 mt-lg-0">
+          <div class="p-4 border rounded-4 bg-white shadow-sm">
+            <h5 class="fw-bold">Contact Info</h5>
+            <p class="mb-1"><strong>Email:</strong> yourmail@example.com</p>
+            <p class="mb-1"><strong>City:</strong> Pune, India</p>
+            <p class="mb-0"><strong>GitHub:</strong> <a href="https://github.com/" target="_blank">Open</a></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-3 bg-dark text-white text-center">
+    <div class="container">
+      <small>© 2026 Anshuman Patil | Built using Bootstrap</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

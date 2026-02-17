@@ -1,0 +1,41 @@
+/* Tag selector */
+body {
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* Background image + position property */
+.hero {
+  min-height: 80vh;
+  background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding: 60px 0; /* padding requirement */
+}
+
+/* Overlay effect */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+.hero .container {
+  position: relative;
+}
+
+/* Class selector */
+.rounded-4 {
+  border-radius: 1rem !important;
+}
+
+/* ID selector */
+#contact {
+  margin-top: 0px; /* margin requirement */
+}
+
+/* Borders */
+table, .border {
+  border-width: 2px !important;
+}
